@@ -4,7 +4,7 @@
 	"name": "Ubuntu-ado-mcp",
 	"image": "mcr.microsoft.com/devcontainers/base:ubuntu",
 	"features": {
-		"ghcr.io/devcontainers/features/node:1": {},
+		"ghcr.io/devcontainers/features/node:2": {},
 		// "ghcr.io/va-h/devcontainers-features/uv:1": {
 		// 	"shellautocompletion": true,
 		// 	"version": "latest"
